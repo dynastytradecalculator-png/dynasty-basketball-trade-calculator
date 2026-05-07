@@ -1,0 +1,26 @@
+# 🏀 Dynasty Basketball Trade Calculator
+
+A simple fantasy basketball trade analyzer tool.
+
+## 🔥 Features
+- Compare Team A vs Team B value
+- Instant trade result (Fair / Winner)
+- Lightweight HTML, CSS, JavaScript
+- Works on GitHub Pages
+
+## 🚀 How to Use
+1. Open index.html in browser
+2. Enter player/team values
+3. Click "Analyze Trade"
+
+## 🌐 Live Demo
+Deploy using GitHub Pages
+
+## 📌 Future Upgrades
+- Player-by-player analysis
+- Fantasy points system
+- Advanced dynasty scoring model
+- AI trade suggestions
+
+## 👨‍💻 Created For
+Dynasty Fantasy Basketball Tools
